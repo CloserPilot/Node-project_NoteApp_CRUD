@@ -19,6 +19,7 @@ function saveNotes(notes) {
 
 function addNote({ title, body }) {
   const data = loadNotes();
+
   if (data.some(note => note.title === title)) {
     return console.log('Duplicado')
   }
